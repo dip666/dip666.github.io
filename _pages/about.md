@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Indore, Madhya Pradesh, India. dnag@iiti.ac.in.
+subtitle: <a href='https://www.iiti.ac.in/'>Department of Civil Engineering, Indian Institute of Technology (IIT) Indore</a>. Indore, Madhya Pradesh, India. dnag@iiti.ac.in.
 
 profile:
   align: right
