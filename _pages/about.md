@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a [href](https://www.iiti.ac.in/)='#'>Indian Instiutue of Technology (IIT) Indore</a>. Indore, Madhya Pradesh, India. dnag@iiti.ac.in.
 
 profile:
   align: right
