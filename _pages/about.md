@@ -6,7 +6,7 @@ subtitle: <a href='#'>Affiliations</a>. Indore, Madhya Pradesh, India. dnag@iiti
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: DN_IITI4.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>555 your office number</p>
