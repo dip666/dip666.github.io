@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a [href](https://www.iiti.ac.in/)='#'>Indian Instiutue of Technology (IIT) Indore</a>. Indore, Madhya Pradesh, India. dnag@iiti.ac.in.
+subtitle: Department of Civil Engineering, Indian Institute of Technology (IIT) Indore [https://ce.iiti.ac.in/]. Indore, Madhya Pradesh, India. dnag@iiti.ac.in.
 
 profile:
   align: right
