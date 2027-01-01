@@ -9,9 +9,9 @@ profile:
   image: DN_IITI4.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>Office Loaction: FC-707, POD-1D, 6th Floor</p>
+    <p>Address: Unit No. 65, FH-07 (New Residential Complex), IIT Indore</p>
+    <p>Indore, Madhya Pradesh 452020</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
