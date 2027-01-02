@@ -4,8 +4,7 @@ cv:
   email: dnag@iiti.ac.in
   location: Indore, MP
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
+  summary: Transport planning researcher and Assistant Professor at IIT Indore, with interdisciplinary training in civil engineering and urban planning, and research experience in India and Europe. Research interests include travel behaviour, travel survey methods, active mobility, the built environment, accessibility and mobility justice, and the use of quantitative modelling, geospatial analytics, and emerging digital technologies to advance sustainable and inclusive transport planning.
   social_networks:
     - network: X
       username: dip6666
@@ -23,17 +22,17 @@ cv:
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
+      - institution: Indian Institute of Technology (IIT) Kharagpur
+        location: Kharagpur, India
         url: https://www.uzh.ch/
-        area: Physics
+        area: Transport Planning
         studyType: PhD
-        start_date: 1900
-        end_date: 1905
+        start_date: 2015
+        end_date: 2021
         score: ""
-        courses: "Theory of Relativity"
+        courses: "Development of Pedestrian Level of Service Along Urban Streets: A Novel Three-Construct Based Measure Using Unsupervised Mining"
         highlights:
-          - Description 1.
+          - Advisor 1: Dr. AK Goswami.
           - Description 2.
 
       - institution: Eidgenössische Technische Hochschule
