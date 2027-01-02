@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Assistant Professor, Department of Civil Engineering, <a href='https://www.iiti.ac.in/'> Indian Institute of Technology (IIT) Indore</a>. dnag@iiti.ac.in.
 
