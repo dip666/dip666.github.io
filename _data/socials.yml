@@ -11,6 +11,6 @@ scholar_userid: GnLsD5AAAAAJ # your Google Scholar ID
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
 whatsapp_number: 919051689465 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 faculty_page: # can be any name here other than the ones already defined in the jekyll-socials plugin
-  logo: https://www.iiti.ac.in/about # can be png, svg, jpg
+  logo: assets/img/IITIlogo.svg # can be png, svg, jpg
   title: Faculty profile at the Department of Civil Engineering
   url: https://ce.iiti.ac.in/
