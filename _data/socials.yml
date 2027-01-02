@@ -14,4 +14,4 @@ whatsapp_number: 919051689465 # your WhatsApp number (full phone number in inter
 faculty_page: # can be any name here other than the ones already defined in the jekyll-socials plugin
   logo: assets/img/IITI_Logo.svg # can be png, svg, jpg
   title: Faculty profile at the Department of Civil Engineering
-  url: https://ce.iiti.ac.in/
+  url: https://ce.iiti.ac.in/people
