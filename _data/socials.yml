@@ -10,7 +10,7 @@ research_gate_profile: Dipanjan-Nag # e.g., Albert_Einstein (the part after rese
 scholar_userid: GnLsD5AAAAAJ # your Google Scholar ID
 orcid_id: 0000-0002-1192-2161 # Replace with your actual 16-digit ORCID iD
 # wechat_qr: # filename of your wechat qr-code saved as an image (e.g., wechat-qr.png if saved to assets/img/wechat-qr.png)
-whatsapp_number: 919051689465 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
+# whatsapp_number: 919051689465 # your WhatsApp number (full phone number in international format. Omit any zeroes, brackets, or dashes when adding the phone number in international format.)
 faculty_page: # can be any name here other than the ones already defined in the jekyll-socials plugin
   logo: assets/img/IITI_Logo-cropped.svg # can be png, svg, jpg
   title: Faculty profile at the Department of Civil Engineering
