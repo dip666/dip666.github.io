@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Portfolio
+title: Research Portfolio
 permalink: /projects/
 description: A growing collection of your cool projects.
 nav: true
